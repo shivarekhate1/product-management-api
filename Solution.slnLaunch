@@ -1,0 +1,35 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "src\\Domain\\Domain.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Application\\Application.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Infrastructure\\Infrastructure.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\API\\API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "tests\\Application.Tests\\Application.Tests.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "tests\\Infrastructure.Tests\\Infrastructure.Tests.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "tests\\API.Tests\\API.Tests.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

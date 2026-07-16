@@ -1,0 +1,19 @@
+2026-07-16 18:52:00.724 +05:30 [INF] Now listening on: https://localhost:7167
+2026-07-16 18:52:00.776 +05:30 [INF] Now listening on: http://localhost:5135
+2026-07-16 18:52:00.961 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-16 18:52:00.967 +05:30 [INF] Hosting environment: Development
+2026-07-16 18:52:00.970 +05:30 [INF] Content root path: E:\Project123\Shiva_proj\Shiva_proj\src\API
+2026-07-16 18:53:03.865 +05:30 [INF] HTTP POST /api/v1/Auth/register responded 200 in 1784.7745 ms
+2026-07-16 19:22:32.652 +05:30 [INF] HTTP POST /api/v1/Auth/login responded 200 in 10748.1190 ms
+2026-07-16 19:23:23.727 +05:30 [INF] HTTP POST /api/v1/Items responded 403 in 200.3816 ms
+2026-07-16 19:24:03.782 +05:30 [INF] HTTP POST /api/v1/Products responded 403 in 16.8273 ms
+2026-07-16 19:32:48.712 +05:30 [INF] HTTP POST /api/v1/Products responded 401 in 77.6632 ms
+2026-07-16 19:34:57.092 +05:30 [INF] HTTP POST /api/v1/Auth/register responded 200 in 491.3990 ms
+2026-07-16 19:35:24.590 +05:30 [INF] HTTP POST /api/v1/Auth/login responded 200 in 67.3436 ms
+2026-07-16 19:35:51.039 +05:30 [WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-07-16 19:35:54.753 +05:30 [INF] HTTP POST /api/v1/Products responded 201 in 3959.1316 ms
+2026-07-16 19:54:07.305 +05:30 [INF] Now listening on: https://localhost:7167
+2026-07-16 19:54:07.436 +05:30 [INF] Now listening on: http://localhost:5135
+2026-07-16 19:54:07.874 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-16 19:54:07.880 +05:30 [INF] Hosting environment: Development
+2026-07-16 19:54:07.881 +05:30 [INF] Content root path: E:\Project123\Shiva_proj\Shiva_proj\src\API

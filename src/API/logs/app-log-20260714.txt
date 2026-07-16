@@ -1,0 +1,8 @@
+2026-07-14 18:05:26.309 +05:30 [INF] Now listening on: http://localhost:5135
+2026-07-14 18:05:26.398 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-14 18:05:26.399 +05:30 [INF] Hosting environment: Development
+2026-07-14 18:05:26.400 +05:30 [INF] Content root path: E:\Shiva_proj\src\API
+2026-07-14 18:09:09.834 +05:30 [INF] Now listening on: http://localhost:5135
+2026-07-14 18:09:09.867 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-14 18:09:09.867 +05:30 [INF] Hosting environment: Development
+2026-07-14 18:09:09.867 +05:30 [INF] Content root path: E:\Shiva_proj\src\API
